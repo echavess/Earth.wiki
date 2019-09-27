@@ -24,7 +24,7 @@ Analizar el proceso de formación, la estructura y geodinámica general de la Ti
 
 ## Contenidos temáticos
 
-1. Lenguaje de programación Python
+### 1. Lenguaje de programación Python
 
 * 1.1.Introducción al lenguaje de programación
 * 1.2.Instalación
