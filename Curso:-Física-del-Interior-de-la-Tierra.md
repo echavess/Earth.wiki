@@ -86,6 +86,23 @@ Se realizará al menos una sesión práctica en el campo, dentro del campus Omar
 
 La semana de asignación de tareas así como de resúmenes de lecturas se indica en el cronograma de clase. 
 
+## Evaluación
+
+El núcleo fundamental de evaluación para este curso es la resolución de tareas, las cuales consisten en problemas y/o ejercicios que requieren la escritura de algoritmos cortos en lenguaje Python para comprender la física de los procesos que ocurren en el interior de la Tierra. Por lo que se recomienda dedicar el tiempo necesario (al menos 1 hora por semana) para comprender los fundamentos de programación científica en Python. 
+
+Se realizarán quizes (individuales) semanales, a partir de la cuarta semana de clase, de una o como máximo dos preguntas teóricas relacionadas con la clase anterior. Los resúmenes de lectura serán de máximo 350 palabras y consisten en una síntesis de la lectura asignada y se entregarán durante la siguiente sesión teórica de clase. 
+
+### Examen final
+
+El examen final abarca todos los contenidos estudiados durante curso y consta de 5 preguntas teórico-prácticas cuya resolución completa deberá incluir: 
+
+* 1. Explicación física del proceso en cuestión. 
+* 2. Solución matemática del proceso físico en estudio. 
+* 3. Algoritmo y visualización de la solución realizado en Python. 
+
+El examen final será en parejas, a libro abierto y el mismo puede ser realizado en el aula o fuera del aula. Deberá ser entregado de manera digital en un máximo de 24 horas después del día y la fecha establecida en el calendario de este programa de estudio, de lo contrario no se tomará en cuenta para la evaluación final del curso. El examen final deberá ser enviado a la dirección electrónica del profesor, descrita al inicio del programa de estudio. 
+
+
 
 
 
