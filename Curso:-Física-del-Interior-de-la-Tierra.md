@@ -102,6 +102,7 @@ El examen final abarca todos los contenidos estudiados durante curso y consta de
 
 El examen final será en parejas, a libro abierto y el mismo puede ser realizado en el aula o fuera del aula. Deberá ser entregado de manera digital en un máximo de 24 horas después del día y la fecha establecida en el calendario de este programa de estudio, de lo contrario no se tomará en cuenta para la evaluación final del curso. El examen final deberá ser enviado a la dirección electrónica del profesor, descrita al inicio del programa de estudio. 
 
+![Cuadro con el desglose de evaluación del curso. ](https://github.com/echavess/Earth/blob/master/Figures_class/Screen%20Shot%202019-09-27%20at%202.02.53%20PM.png)
 
 
 
