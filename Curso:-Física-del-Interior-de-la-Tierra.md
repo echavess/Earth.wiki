@@ -14,9 +14,12 @@ El aprendizaje y uso de un lenguaje de programación moderno como Python, dará 
 Analizar el proceso de formación, la estructura y geodinámica general de la Tierra sólida utilizando bases teóricas y prácticas mediante herramientas computacionales modernas, para la comprensión e interpretación de procesos geofísicos. 
 
 ## Objetivos específicos del curso
-•	Construir los conceptos fundamentales de programación en lenguaje Python para el procesamiento, análisis de datos geofísicos y diseminación de resultados científicos. 
+•	Construir los conceptos fundamentales de programación en lenguaje Python para el procesamiento, análisis de datos geofísicos y diseminación de resultados científicos.
+ 
 •	Explicar el proceso de formación de la Tierra y su estructura interna. 
+
 •	Realizar una introducción de las cuatro principales herramientas teóricas de la geofísica: La gravedad, la elasticidad, la mecánica de fluidos y el transporte de calor. 
+
 •	Aplicar conceptos de la física clásica para analizar la Tierra sólida. 
 
 
