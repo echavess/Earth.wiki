@@ -51,26 +51,26 @@ Analizar el proceso de formación, la estructura y geodinámica general de la Ti
 * 3.6. Isostasia
 * 3.7. Reología
 
-4.	Sismología y la estructura interna de la Tierra
+### 4. Sismología y la estructura interna de la Tierra
 
-4.1.	 Teoría de elasticidad
-4.2.	 Fricción y modelos constitutivos
-4.3.	 Ondas sísmicas
-4.4.	 Instrumentación sísmica
-4.5.	 Sismología de temblores
-4.6.	 Propagación de ondas sísmicas
-4.7.	 Estructura interna de la Tierra
+4.1. Teoría de elasticidad
+4.2. Fricción y modelos constitutivos
+4.3. Ondas sísmicas
+4.4. Instrumentación sísmica
+4.5. Sismología de temblores
+4.6. Propagación de ondas sísmicas
+4.7. Estructura interna de la Tierra
 
+### 5. Sismología de campo
 
-5.	Sismología de campo
-5.1.	 Instalación de instrumentación sísmica y recolección de datos
-5.2.	 Procesamiento y análisis de datos sísmicos en el dominio de la frecuencia y en el dominio del tiempo. 
+* 5.1. Instalación de instrumentación sísmica y recolección de datos
+* 5.2. Procesamiento y análisis de datos sísmicos en el dominio de la frecuencia y en el dominio del tiempo. 
  
-6.	Geomagnetismo y Paleomagnetismo
+### 6. Geomagnetismo y Paleomagnetismo
 
-6.1.	 Introducción histórica
-6.2.	 Geomagnetismo
-6.3.	 Paleomagnetismo
+* 6.1. Introducción histórica
+* 6.2. Geomagnetismo
+* 6.3. Paleomagnetismo
 
 
 
