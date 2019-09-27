@@ -119,6 +119,8 @@ Distribución porcentual de la evaluación:
 
 * 6. Copiar o plagiar durante la realización de quizes, exámenes o resolución de ejercicios esta completamente prohibido en esta clase. En caso de infringir este punto, el o la estudiante perderá la clase inmediatamente y su posibilidad de matricularla nuevamente, según los artículos 24, 24 BIS y 25 del reglamento general sobre los procesos de enseñanza y aprendizaje de la Universidad Nacional.
 
+[Cronograma del curso](https://github.com/echavess/Earth/blob/master/cronograma_curso/cronograma_curso.pdf)
+
 
 
 
