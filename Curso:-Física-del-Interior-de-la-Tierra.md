@@ -102,7 +102,22 @@ El examen final abarca todos los contenidos estudiados durante curso y consta de
 
 El examen final será en parejas, a libro abierto y el mismo puede ser realizado en el aula o fuera del aula. Deberá ser entregado de manera digital en un máximo de 24 horas después del día y la fecha establecida en el calendario de este programa de estudio, de lo contrario no se tomará en cuenta para la evaluación final del curso. El examen final deberá ser enviado a la dirección electrónica del profesor, descrita al inicio del programa de estudio. 
 
+Distribución porcentual de la evaluación: 
+
 ![Cuadro con el desglose de evaluación del curso. ](https://github.com/echavess/Earth/blob/master/Figures_class/Screen%20Shot%202019-09-27%20at%202.02.53%20PM.png)
+
+## Importante:
+* 1. En este curso no está permitida la prueba extraordinaria con base en el artículo 31 del reglamento general sobre los procesos de enseñanza y aprendizaje de la Universidad Nacional. 
+
+* 2. Se aplicará el artículo 18 del reglamento general sobre los procesos de enseñanza y aprendizaje de la Universidad Nacional para el redondeo de la nota final del curso. 
+
+* 3. La entrega y discusión por parte del profesor, de los documentos de evaluación (resúmenes, de lectura, tareas: resolución de problemas y ejercicios, etc.), se realizará a más tardar 8 días después de su día de ejecución, de conformidad con el artículo 20 del reglamento general sobre los procesos de enseñanza y aprendizaje de la Universidad Nacional. 
+
+* 4. La presencia en las sesiones teóricas y prácticas es obligatoria. Se recomienda una participación constante para aprobar con éxito la clase. 
+
+* 5. Está completamente prohibido el uso del teléfono celular durante las horas de clase (sesiones teóricas y prácticas), con la excepción de llamadas urgentes que de otra manera comprometa la salud física del estudiante o familiar. 
+
+* 6. Copiar o plagiar durante la realización de quizes, exámenes o resolución de ejercicios esta completamente prohibido en esta clase. En caso de infringir este punto, el o la estudiante perderá la clase inmediatamente y su posibilidad de matricularla nuevamente, según los artículos 24, 24 BIS y 25 del reglamento general sobre los procesos de enseñanza y aprendizaje de la Universidad Nacional.
 
 
 
