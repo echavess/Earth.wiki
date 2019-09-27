@@ -36,22 +36,20 @@ Analizar el proceso de formación, la estructura y geodinámica general de la Ti
 * 1.8.Vectores y Matrices
 * 1.9.Bucles y funciones
 
+### 2. La formación del planeta Tierra
 
+* 2.1. El sistema solar
+* 2.2. Dinámica terrestre en el sistema solar
 
-2.	La formación del planeta Tierra
+### 3. Gravedad y geodinámica de la Tierra
 
-2.1.	 El sistema solar
-2.2.	 Dinámica terrestre en el sistema solar
-
-3.	Gravedad y geodinámica de la Tierra
-
-3.1.	 El tamaño y forma de la Tierra
-3.2.	 Gravitación
-3.3.	 La rotación de la Tierra
-3.4.	 La figura y gravedad Terrestre
-3.5.	 Anomalías gravimétricas y su interpretación
-3.6.	 Isostasia
-3.7.	 Reología
+* 3.1. El tamaño y forma de la Tierra
+* 3.2. Gravitación
+* 3.3. La rotación de la Tierra
+* 3.4. La figura y gravedad Terrestre
+* 3.5. Anomalías gravimétricas y su interpretación
+* 3.6. Isostasia
+* 3.7. Reología
 
 4.	Sismología y la estructura interna de la Tierra
 
