@@ -1,4 +1,4 @@
-# Descripción general del curso
+## Descripción general del curso
 
 Mediante el uso de herramientas computacionales modernas y lenguaje de programación Python, este curso pretende brindarle a las y los estudiantes, una introducción a la estructura, composición y procesos físicos que gobiernan la Tierra sólida, incluida su formación y propiedades orbitales fundamentales. Dentro de los temas por abordar se incluye: Fundamentos de programación y análisis de datos geofísicos en Python, formación y estructura de la Tierra sólida, tectónica de placas, vulcanismo, terremotos, tsunamis, propagación de ondas sísmicas, reología e isostasia, campos magnéticos y de gravedad, elasticidad, mecánica de fluidos y transporte de calor. 
 
