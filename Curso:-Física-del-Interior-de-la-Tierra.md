@@ -72,6 +72,21 @@ Analizar el proceso de formación, la estructura y geodinámica general de la Ti
 * 6.2. Geomagnetismo
 * 6.3. Paleomagnetismo
 
+## Metodología
+
+Al ser un curso de naturaleza teórico-laboratorio se pretende que los estudiantes desarrollen un aprendizaje de los contenidos temáticos basado en el pensamiento crítico del material compartido antes y durante las sesiones teóricas. Mediante sesiones prácticas de aprendizaje cooperativo, se asignarán tareas de resolución de problemas que involucran el uso de la mecánica clásica para comprender la física del interior de la Tierra y que pueden o no incluir el desarrollo de algoritmos cortos en lenguaje de programación Python. También, se asignarán lecturas obligatorias en idioma ingles y/o español. 
+
+Las sesiones prácticas se realizarán en un laboratorio de cómputo el cual contará con las herramientas necesarias para el desarrollo de algoritmos en lenguaje Python. El número del laboratorio, así como su ubicación será comunicado por parte del profesor del curso durante la primera sesión teórica y también estará en la página web del curso. 
+
+Los resultados de las tareas, ejercicios o trabajos asignados deberán ser presentados al profesor por escrito o de manera digital en las fechas indicadas en este programa de estudio o acordadas por todas y todos los miembros de la clase. Presentaciones de documentos fuera de las fechas acordadas no serán tomadas en cuenta para la evaluación final del curso, sin excepción. 
+
+Se realizarán sesiones prácticas con un enfoque de aprendizaje basado en proyectos, en donde las y los estudiantes adquieran los conocimientos y competencias necesarias para escribir algoritmos cortos en lenguaje de programación Python que les permitan comprender la física de los procesos naturales que ocurren en el interior de la Tierra. La descripción de las sesiones prácticas será entregada semanalmente en la página web del curso (ver al inicio). Cada estudiante se encuentra en la obligación de imprimir (si se requiere) y leer el material de las sesiones prácticas antes de iniciar las mismas y estar lista o listo para desarrollar el mismo en el tiempo asignado. 
+
+Se realizará al menos una sesión práctica en el campo, dentro del campus Omar Dengo de la Universidad Nacional en Heredia, con el propósito de registrar y recolectar datos geofísicos y/o sismológicos para su posterior procesamiento, análisis e interpretación. 
+
+La semana de asignación de tareas así como de resúmenes de lecturas se indica en el cronograma de clase. 
+
+
 
 
 
