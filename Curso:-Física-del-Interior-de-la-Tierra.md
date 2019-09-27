@@ -24,17 +24,19 @@ Analizar el proceso de formación, la estructura y geodinámica general de la Ti
 
 ## Contenidos temáticos
 
-1.	Lenguaje de programación Python
+1. Lenguaje de programación Python
 
-1.1.	 Introducción al lenguaje de programación
-1.2.	 Instalación
-1.3.	 Librerías científicas: Numpy, Matlplotlib y Scipy.  
-1.4.	 Enteros, reales y operadores aritméticos
-1.5.	 Booleanos, operadores lógicos y cadenas
-1.6.	 Listas
-1.7.	 Tuplas
-1.8.	 Vectores y Matrices
-1.9.	 Bucles y funciones
+`1.1.	 Introducción al lenguaje de programación`
+`1.2.	 Instalación`
+`1.3.	 Librerías científicas: Numpy, Matlplotlib y Scipy.  `
+`1.4.	 Enteros, reales y operadores aritméticos`
+`1.5.	 Booleanos, operadores lógicos y cadenas`
+`1.6.	 Listas`
+`1.7.	 Tuplas`
+`1.8.	 Vectores y Matrices`
+`1.9.	 Bucles y funciones`
+***
+
 
 2.	La formación del planeta Tierra
 
